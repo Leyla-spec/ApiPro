@@ -3,56 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\ApiPro\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\attributes\\filelengthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\attributes\\filelengthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\apipro.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\apipro.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\productdtos\\productreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\productdtos\\productreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\categorydtos\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\categorydtos\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\helper\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\helper\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\mapper\\mapprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\mapper\\mapprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\categorydtos\\categoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\categorydtos\\categoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\productdtos\\productcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\productdtos\\productcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\data\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\data\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -63,12 +39,28 @@
       "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\apipro.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\apipro.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\productdtos\\productcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\productdtos\\productcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\productdtos\\productreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\productdtos\\productreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\data\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\data\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\dtos\\categorydtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|c:\\users\\user\\source\\repos\\apipro\\apipro\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E7217D-A124-436D-BC51-AA040C8B39FA}|ApiPro\\ApiPro.csproj|solutionrelative:apipro\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,190 +70,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FileLengthAttribute.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Attributes\\FileLengthAttribute.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Attributes\\FileLengthAttribute.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Attributes\\FileLengthAttribute.cs",
-              "RelativeToolTip": "ApiPro\\Attributes\\FileLengthAttribute.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T13:08:16.767Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CategoryConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
-              "RelativeToolTip": "ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:40:28.82Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CategoryCreateDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
-              "RelativeToolTip": "ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T12:31:20.045Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ApiPro",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\ApiPro.csproj",
-              "RelativeDocumentMoniker": "ApiPro\\ApiPro.csproj",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\ApiPro.csproj",
-              "RelativeToolTip": "ApiPro\\ApiPro.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-18T11:25:00.885Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Models\\Category.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Models\\Category.cs",
-              "RelativeToolTip": "ApiPro\\Models\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:49:19.091Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "ApiPro\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAkwDIAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:44:28.42Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ProductReturnDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "RelativeToolTip": "ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T12:33:20.385Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CategoryReturnDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "RelativeToolTip": "ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T12:56:30.977Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "ApiPro\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAACQAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:09:33.636Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ProductCategoryDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
-              "RelativeToolTip": "ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T12:28:14.702Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Models\\Product.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Models\\Product.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Models\\Product.cs",
-              "RelativeToolTip": "ApiPro\\Models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:07:31.293Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ProductConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
-              "RelativeToolTip": "ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:40:10.152Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ApiDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\ApiDbContext.cs",
-              "RelativeDocumentMoniker": "ApiPro\\Data\\ApiDbContext.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\ApiDbContext.cs",
-              "RelativeToolTip": "ApiPro\\Data\\ApiDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:25:18.9Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "GlobalUsing.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\GlobalUsing.cs",
-              "RelativeDocumentMoniker": "ApiPro\\GlobalUsing.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\GlobalUsing.cs",
-              "RelativeToolTip": "ApiPro\\GlobalUsing.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:33:26.244Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
@@ -276,41 +86,197 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 1,
+              "Title": "CategoryReturnDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "RelativeToolTip": "ApiPro\\Dtos\\CategoryDtos\\CategoryReturnDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:44:16.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ApiPro\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:00:36.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MapProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Mapper\\MapProfile.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Mapper\\MapProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Mapper\\MapProfile.cs",
+              "RelativeToolTip": "ApiPro\\Mapper\\MapProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:38.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Helper\\FileManager.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Helper\\FileManager.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Helper\\FileManager.cs",
+              "RelativeToolTip": "ApiPro\\Helper\\FileManager.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:35.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "ApiPro\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:19.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "RelativeToolTip": "ApiPro\\Dtos\\CategoryDtos\\CategoryUpdateDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:08:17.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ApiPro\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:17.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Program.cs",
               "RelativeDocumentMoniker": "ApiPro\\Program.cs",
               "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Program.cs",
               "RelativeToolTip": "ApiPro\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:02:00.052Z",
+              "WhenOpened": "2025-09-19T08:01:57.175Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "ApiPro\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Properties\\launchSettings.json",
-              "RelativeToolTip": "ApiPro\\Properties\\launchSettings.json",
+              "DocumentIndex": 8,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "ApiPro\\GlobalUsing.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\GlobalUsing.cs",
+              "RelativeToolTip": "ApiPro\\GlobalUsing.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-18T11:15:07.191Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:55.606Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "WeatherForecast.cs",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\WeatherForecast.cs",
-              "RelativeDocumentMoniker": "ApiPro\\WeatherForecast.cs",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\WeatherForecast.cs",
-              "RelativeToolTip": "ApiPro\\WeatherForecast.cs",
+              "DocumentIndex": 9,
+              "Title": "ApiPro.http",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\ApiPro.http",
+              "RelativeDocumentMoniker": "ApiPro\\ApiPro.http",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\ApiPro.http",
+              "RelativeToolTip": "ApiPro\\ApiPro.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-19T08:01:45.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
+              "RelativeToolTip": "ApiPro\\Dtos\\ProductDtos\\ProductCategoryDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T11:01:57.392Z",
+              "WhenOpened": "2025-09-19T08:01:32.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductReturnDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "RelativeToolTip": "ApiPro\\Dtos\\ProductDtos\\ProductReturnDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:30.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\ApiDbContext.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Data\\ApiDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\ApiDbContext.cs",
+              "RelativeToolTip": "ApiPro\\Data\\ApiDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:28.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "RelativeToolTip": "ApiPro\\Dtos\\CategoryDtos\\CategoryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:25.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ApiPro\\ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "ApiPro\\Data\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:01:23.437Z",
               "EditorCaption": ""
             }
           ]

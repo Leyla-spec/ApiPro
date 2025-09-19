@@ -28,9 +28,19 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "category",
-        "Type": "ApiPro.Models.Category",
-        "IsRequired": true
+        "Name": "Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Description",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "File",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": [
@@ -157,17 +167,7 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[ApiPro.Models.Product, ApiPro, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "ApiPro.Controllers.ProductController",
@@ -178,8 +178,8 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "product",
-        "Type": "ApiPro.Models.Product",
+        "Name": "productCategotyDto",
+        "Type": "ApiPro.Dtos.ProductDtos.ProductCategoryDto",
         "IsRequired": true
       }
     ],

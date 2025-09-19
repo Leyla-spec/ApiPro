@@ -1,9 +1,30 @@
+using ApiPro.Dtos.CategoryDtos;
+using ApiPro.Mapper;
+using FluentValidation;
+using FluentValidation.AspNetCore;
+using MicroElements.Swashbuckle.FluentValidation.AspNetCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+    // Add FV
+builder.Services.AddFluentValidationAutoValidation();
+builder.Services.AddFluentValidationClientsideAdapters();
+
+builder.Services.AddAutoMapper(opt =>
+{
+    opt.AddMaps(typeof(MapProfile));
+}
+)
+;
+
+builder.Services.AddFluentValidationRulesToSwagger();
+
+// Add FV validators
+builder.Services.AddValidatorsFromAssemblyContaining<CategoryCreateDto>();
+
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -19,6 +40,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
+app.UseStaticFiles();
 
 app.UseAuthorization();
 

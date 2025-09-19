@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiPro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d78b96c0699854a9fb33ce3f19e18f4d59a62aa3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiPro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiPro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

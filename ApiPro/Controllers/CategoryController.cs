@@ -1,4 +1,6 @@
 ﻿using ApiPro.Dtos.CategoryDtos;
+using ApiPro.Helper;
+using AutoMapper;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -7,7 +9,8 @@ namespace ApiPro.Controllers
     [Route("api/[controller]")]
     [ApiController]
     public class CategoryController
-        (ApiDbContext apiDbContext)
+        (ApiDbContext apiDbContext, 
+        IMapper mapper)
         : ControllerBase
     {
         [HttpGet]
@@ -16,19 +19,7 @@ namespace ApiPro.Controllers
             var categories = apiDbContext.Categories
                 .Include(c => c.Products)
                 .ToList();
-            var categoryReturnDtos = categories.Select(category => new CategoryReturnDto
-            {
-                Name = category.Name,
-                Description = category.Description,
-                CreatedAt = category.CreatedAt,
-                UpdatedAt = category.UpdatedAt,
-                Products = category.Products?.Select(product => new ProductInCategoryReturnDto
-                {
-                    Id = product.Id,
-                    Name = product.Name,
-                    Price = product.Price
-                }).ToList()
-            }).ToList();
+           var categoryReturnDtos = mapper.Map<List<CategoryReturnDto>>(categories);
 
             return Ok(categoryReturnDtos);
         }
@@ -42,47 +33,34 @@ namespace ApiPro.Controllers
             {
                 return NotFound();
             }
-            var categoryReturnDto = new CategoryReturnDto
-            {
-                Name = category.Name,
-                Description = category.Description,
-                CreatedAt = category.CreatedAt,
-                UpdatedAt = category.UpdatedAt,
-                Products = category.Products.Select(product => new ProductInCategoryReturnDto
-                {
-                    Id = product.Id,
-                    Name = product.Name,
-                    Price = product.Price
-                }).ToList()
-            };
+            var categoryReturnDto = mapper.Map<CategoryReturnDto>(category);
 
             return Ok(categoryReturnDto);
         }
         [HttpPost]
-        public ActionResult<Category> CreateCategory(CategoryCreateDto categoryCreateDto)
+        public ActionResult<Category> CreateCategory([FromForm]CategoryCreateDto categoryCreateDto)
         {
-            var category = new Category
-            {
-                Name = categoryCreateDto.Name,
-                Description = categoryCreateDto.Description,
-                CreatedAt = DateTime.UtcNow
-            };
+            var category = mapper.Map<Category>(categoryCreateDto);
             apiDbContext.Categories.Add(category);
             apiDbContext.SaveChanges();
             return StatusCode(201, category);
 
         }
+
         [HttpPut("{id}")]
-        public ActionResult<Category> UpdateCategory(int id, Category updatedCategory)
+        public ActionResult<Category> UpdateCategory([FromRoute] int id,[FromForm] CategoryUpdateDto categoryUpdateDto)
         {
             var category = apiDbContext.Categories.Find(id);
             if (category == null)
-            {
                 return NotFound();
+            string oldImageUrl = category.ImageUrl;
+            mapper.Map(categoryUpdateDto, category);
+            if (categoryUpdateDto.File != null)
+            {
+                FileManager.DeleteFile("images", oldImageUrl);
             }
-            category.Name = updatedCategory.Name;
             apiDbContext.SaveChanges();
-            return Ok(category);
+            return NoContent();
         }
         [HttpDelete("{id}")]
         public ActionResult DeleteCategory(int id)
